@@ -47,7 +47,7 @@ with col1:
     dti_ratio = st.slider('DTI Ratio', 0.0, 1.0, 0.3, step=0.01)
 
     # Categoricals
-    education = st.selectbox('Education Level', ['High School', "Master's", 'PhD', 'Bachelor's'])
+    education = st.selectbox('Education Level', ['High School', "Master's", 'PhD', 'Bachelors'])
     employment_type = st.selectbox('Employment Type', ['Unemployed', 'Part-time', 'Self-employed', 'Full-time'])
     marital_status = st.selectbox('Marital Status', ['Married', 'Single', 'Divorced'])
     loan_purpose = st.selectbox('Loan Purpose', ['Business', 'Education', 'Home', 'Other', 'Auto'])
